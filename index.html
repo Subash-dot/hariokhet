@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Fresh organic vegetables sourced locally in Pokhara. Order online and get farm-fresh produce delivered to your door."/>
+  <title>HariyoKhet – Fresh Organic Vegetables</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#2d6a4f',
+            light: '#d8f3dc',
+            accent: '#74c69d',
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="font-sans text-gray-800 bg-white">
+
+  <!-- NAVBAR -->
+  <nav class="bg-primary text-white px-6 py-4 flex justify-between items-center sticky top-0 z-50 shadow-md">
+    <div class="text-2xl font-bold tracking-wide">🌿 HariyoKhet</div>
+    <ul class="hidden md:flex gap-8 text-sm font-medium">
+      <li><a href="#about" class="hover:text-accent transition">About</a></li>
+      <li><a href="#products" class="hover:text-accent transition">Products</a></li>
+      <li><a href="#why-us" class="hover:text-accent transition">Why Us</a></li>
+      <li><a href="#contact" class="hover:text-accent transition">Contact</a></li>
+    </ul>
+    <button id="menuBtn" class="md:hidden text-white focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden bg-primary text-white px-6 py-4 flex-col gap-4 text-sm font-medium md:hidden">
+    <a href="#about" class="hover:text-accent" onclick="closeMenu()">About</a>
+    <a href="#products" class="hover:text-accent" onclick="closeMenu()">Products</a>
+    <a href="#why-us" class="hover:text-accent" onclick="closeMenu()">Why Us</a>
+    <a href="#contact" class="hover:text-accent" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="bg-light py-24 px-6 text-center">
+    <h1 class="text-4xl md:text-6xl font-extrabold text-primary leading-tight mb-4">
+      Farm Fresh. <br class="hidden md:block"/> Certified Organic.
+    </h1>
+    <p class="text-lg md:text-xl text-gray-600 max-w-xl mx-auto mb-8">
+      Order fresh organic vegetables grown locally in Pokhara. No chemicals. No compromise. Just pure nature on your plate.
+    </p>
+    <a href="#contact"
+      class="bg-primary text-white px-8 py-3 rounded-full text-lg font-semibold hover:bg-green-800 transition shadow-md inline-block">
+      Order Now
+    </a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="py-20 px-6 max-w-4xl mx-auto text-center">
+    <h2 class="text-3xl font-bold text-primary mb-4">Who We Are</h2>
+    <p class="text-gray-600 text-lg leading-relaxed">
+      HariyoKhet is a Pokhara-based organic vegetable business committed to growing and delivering
+      100% natural, pesticide-free produce to local homes and restaurants. We work directly with
+      local farmers in the Gandaki region to ensure freshness from soil to table.
+    </p>
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+      <div class="bg-light rounded-xl p-6 shadow-sm">
+        <div class="text-4xl mb-3">🌱</div>
+        <h3 class="font-bold text-primary text-lg">100% Organic</h3>
+        <p class="text-gray-500 text-sm mt-1">No synthetic pesticides or fertilizers used.</p>
+      </div>
+      <div class="bg-light rounded-xl p-6 shadow-sm">
+        <div class="text-4xl mb-3">🚚</div>
+        <h3 class="font-bold text-primary text-lg">Home Delivery</h3>
+        <p class="text-gray-500 text-sm mt-1">Fresh delivery across Pokhara within 24 hours.</p>
+      </div>
+      <div class="bg-light rounded-xl p-6 shadow-sm">
+        <div class="text-4xl mb-3">🤝</div>
+        <h3 class="font-bold text-primary text-lg">Local Farmers</h3>
+        <p class="text-gray-500 text-sm mt-1">Supporting Gandaki Province farming communities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="products" class="bg-gray-50 py-20 px-6">
+    <div class="max-w-5xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-primary mb-2">Our Products</h2>
+      <p class="text-gray-500 mb-10">Seasonal, fresh, and always organic.</p>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <!-- Product Card -->
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🥦</div>
+          <h3 class="font-semibold text-gray-800">Broccoli</h3>
+          <p class="text-primary font-bold mt-1">Rs. 120/kg</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🍅</div>
+          <h3 class="font-semibold text-gray-800">Tomatoes</h3>
+          <p class="text-primary font-bold mt-1">Rs. 80/kg</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🥕</div>
+          <h3 class="font-semibold text-gray-800">Carrots</h3>
+          <p class="text-primary font-bold mt-1">Rs. 90/kg</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🌿</div>
+          <h3 class="font-semibold text-gray-800">Spinach</h3>
+          <p class="text-primary font-bold mt-1">Rs. 60/bundle</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🧅</div>
+          <h3 class="font-semibold text-gray-800">Onions</h3>
+          <p class="text-primary font-bold mt-1">Rs. 70/kg</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🥬</div>
+          <h3 class="font-semibold text-gray-800">Cabbage</h3>
+          <p class="text-primary font-bold mt-1">Rs. 50/piece</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🌶️</div>
+          <h3 class="font-semibold text-gray-800">Chilli</h3>
+          <p class="text-primary font-bold mt-1">Rs. 100/kg</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow p-5 hover:shadow-md transition">
+          <div class="text-5xl mb-3">🥒</div>
+          <h3 class="font-semibold text-gray-800">Cucumber</h3>
+          <p class="text-primary font-bold mt-1">Rs. 55/kg</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section id="why-us" class="py-20 px-6 max-w-4xl mx-auto">
+    <h2 class="text-3xl font-bold text-primary text-center mb-10">Why Choose HariyoKhet?</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="flex items-start gap-4">
+        <span class="text-3xl">✅</span>
+        <div>
+          <h3 class="font-semibold text-lg">Certified Chemical-Free</h3>
+          <p class="text-gray-500 text-sm">All produce is grown without synthetic pesticides or GMO seeds.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="text-3xl">📦</span>
+        <div>
+          <h3 class="font-semibold text-lg">Fresh Weekly Boxes</h3>
+          <p class="text-gray-500 text-sm">Subscribe to our weekly vegetable box and save up to 15%.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="text-3xl">📍</span>
+        <div>
+          <h3 class="font-semibold text-lg">Locally Sourced</h3>
+          <p class="text-gray-500 text-sm">All vegetables come from farms within Gandaki Province.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4">
+        <span class="text-3xl">💰</span>
+        <div>
+          <h3 class="font-semibold text-lg">Fair & Transparent Pricing</h3>
+          <p class="text-gray-500 text-sm">No hidden costs. Market-fair prices with bulk discounts available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="bg-light py-20 px-6">
+    <div class="max-w-xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-primary mb-2">Get In Touch</h2>
+      <p class="text-gray-500 mb-8">Place an order or ask a question. We'll reply within a few hours.</p>
+      <!-- Replace YOUR_FORM_ID with your actual Formspree form ID -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="bg-white rounded-2xl shadow-md p-8 text-left space-y-5">
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1" for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Suresh Adhikari"
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary text-sm"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1" for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" required placeholder="+977 98XXXXXXXX"
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary text-sm"/>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1" for="message">Your Order / Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="e.g. I'd like 2kg broccoli and 1kg tomatoes..."
+            class="w-full border border-gray-300 rounded-lg px-4 py-2 focus:outline-none focus:ring-2 focus:ring-primary text-sm resize-none"></textarea>
+        </div>
+        <button type="submit"
+          class="w-full bg-primary text-white py-3 rounded-full font-semibold hover:bg-green-800 transition text-sm">
+          Send Order / Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-primary text-white text-center py-8 px-6">
+    <p class="text-lg font-bold mb-1">🌿 HariyoKhet</p>
+    <p class="text-sm text-green-200">Pokhara, Gandaki Province, Nepal</p>
+    <p class="text-sm text-green-200 mt-1">📞 +977 98XXXXXXXX &nbsp;|&nbsp; 📧 hello@hariyokhet.com</p>
+    <div class="flex justify-center gap-6 mt-4 text-sm text-green-300">
+      <a href="#" class="hover:text-white transition">Facebook</a>
+      <a href="#" class="hover:text-white transition">Instagram</a>
+      <a href="#" class="hover:text-white transition">WhatsApp</a>
+    </div>
+    <p class="text-xs text-green-400 mt-6">© 2026 HariyoKhet. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
